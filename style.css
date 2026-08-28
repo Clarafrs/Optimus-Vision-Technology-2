@@ -34,7 +34,8 @@ header h1 {
 
 .container {
     display: flex;
-    max-width: 1300px;
+    width: 90%;
+    max-width: 1600px;
     margin: 0 auto;
     min-height: calc(100vh - 120px);
 }
